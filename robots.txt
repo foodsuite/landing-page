@@ -1,4 +1,24 @@
+# Everyone may crawl this site.
 User-agent: *
+Allow: /
+
+# AI search: these decide whether FoodSuite can appear in AI answers.
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+Allow: /
+
+# AI assistants opening the page because a user asked.
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+Allow: /
+
+# AI model training. To opt out, change Allow to Disallow here only;
+# the AI search bots above are controlled separately.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://www.foodsuite.app/sitemap.xml

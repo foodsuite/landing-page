@@ -1,0 +1,157 @@
+# FoodSuite
+
+> FoodSuite is restaurant management and point of sale (POS) software made for Bangladesh. It covers billing, kitchen display, stock, recipe costing and daily profit and loss in one system, works offline, and costs BDT 10,000 per month with all twelve modules included.
+
+Key facts:
+
+- Built for: restaurants, cafés and coffee shops, pastry shops, and multi-outlet chains
+- Market: Bangladesh, with Bangla on every screen, receipt and report, and amounts in taka
+- Runs on: phone, tablet or counter PC
+- Offline: billing continues without internet and syncs when the connection returns
+- Payments: bKash, Nagad, card and cash, which can be split across one bill
+- Tax: VAT and service charge on every bill, with tax reports and Mushak export
+- Price: BDT 10,000 per month, with no feature tiers
+- Book a demo: WhatsApp +880 1708-777376
+
+The dishes, costs and figures in the website's live demo are illustrative samples, not customer data.
+
+Source: https://www.foodsuite.app/
+Last updated: 2026-12-29
+
+## Features
+
+### Tables & orders
+
+See which table is free and which still owes a bill. Every table at a glance. Take dine-in and takeaway orders from the same screen, and keep billing even when the internet is down.
+
+- Hold an order, move or merge tables
+- Split bills, discounts and voids with approval
+- Dine-in and takeaway from one screen
+
+### Kitchen screen
+
+Orders go straight to the kitchen. Tickets land on the kitchen screen the moment the bill is sent. No shouting, no lost slips.
+
+- Split by station, in order
+- A timer and a sound alert on every ticket
+- The cook sees low stock before it runs out
+
+### Recipes & food cost
+
+Know what every plate costs you. Each dish carries its ingredient recipe. Every sale deducts stock, and the margin is there to see.
+
+- Ingredient-level cost for every dish
+- Stock drops with each sale
+- Margin by item, not a guess
+
+### Profit & loss
+
+The real profit, not just the sales figure. Sales minus ingredients, expenses and salaries. You also see where the leakage is.
+
+- Daily profit and loss on one page
+- By day, by item and by outlet
+- Unusual numbers flagged for you
+
+### QR table ordering
+
+Guests order from their own phone. A guest scans the QR on the table and places the order. They need no account, and nothing reaches the kitchen until you approve it.
+
+- One QR per table
+- The same menu that feeds the counter
+- Mark a dish unavailable in a tap
+
+### Purchase book
+
+The market list writes itself. A list of what to buy, built from what is running low. Supplier dues and returns stay on the books.
+
+- One tap from low stock to shopping list
+- Purchase price and expiry recorded
+- What you owe each supplier, always current
+
+### Day close
+
+Close the day in one step. Match the cash and close the shift, count the stock, write down the wastage. Then see the day on one page.
+
+- Shift open and cash-up per cashier
+- Counted stock compared with expected
+- Today’s profit and anything unusual
+
+### Safe accounts
+
+Big discounts need a manager. A large discount or a refund asks for the manager’s PIN. Everything is logged, and your books are backed up regularly.
+
+- Manager PIN on discounts and refunds
+- An audit log of who did what
+- Regular backups
+
+### Also included
+
+- Online ordering: Customers order from your own page. Orders land in the same counter and kitchen queue.
+- Delivery management: Assign riders, set zones and fees, and track each order to the door.
+- Staff & payroll: Attendance, salaries and advances kept in one ledger.
+- Loyalty & CRM: One customer record across dine-in, takeaway and delivery, with points and rewards.
+- Multi-branch: Run every outlet from one account, with menus, prices and stock per branch.
+- Reservations: Take bookings and hold tables, tied directly to your floor plan.
+
+## Owner controls and data
+
+- Every action has a name on it: Each staff member has a PIN and their own permissions. Discounts, voids and refunds all go to the audit log.
+- Stock never changes silently: Every stock movement is recorded. Wastage, returns and corrections all leave a trace.
+- Your data is yours: The owner can take a backup and download it at any time. Reports export to CSV.
+
+## Pricing
+
+FoodSuite has one plan: BDT 10,000 per month. It includes every module, with no tiers and no add-ons to unlock later.
+
+- Point of sale
+- Digital / QR menu
+- Kitchen display
+- Inventory & stock
+- Tables & floor
+- Online ordering
+- Delivery management
+- Staff & payroll
+- Loyalty & CRM
+- Analytics & reports
+- Multi-branch
+- Reservations
+
+## Getting started
+
+1. See the demo: Run the bill at the top of this page, then book a walkthrough with our team.
+2. Bring your old lists: Menu, ingredients, suppliers and customers. Paste them in from a spreadsheet and they are in.
+3. Go live: We check you are ready and fix a go-live day. For the first few days, run it alongside your old ledger.
+
+## Frequently asked questions
+
+### What happens when the internet goes down?
+
+Your counter keeps taking orders and billing. Everything is stored on the device and syncs by itself once the connection returns.
+
+### Can I run more than one branch?
+
+Yes. Every outlet runs from one account, with its own menu, pricing and stock, and reports you can view per branch or combined.
+
+### Can I take bKash and Nagad payments?
+
+Yes. The cashier records the payment type on the bill, and one bill can be split across several types. An online payment gateway can be switched on separately if you want one.
+
+### Is it hard to bring in my old menu and stock?
+
+No. Paste from a spreadsheet and you get a preview first. If something is wrong, nothing is saved until you fix it.
+
+### Can staff see everything?
+
+No. Each staff member works with their own PIN and permissions. Income, expenses and salaries are visible only to the owner and the manager.
+
+### What if data gets lost?
+
+Backups are taken regularly. If it is ever needed, the owner can restore from a backup without calling anyone.
+
+### Is it really one price for everything?
+
+Yes. BDT 10,000 per month covers all twelve modules. There are no feature tiers.
+
+## Contact
+
+Book a demo on WhatsApp: https://wa.me/8801708777376

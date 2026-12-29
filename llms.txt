@@ -1,0 +1,28 @@
+# FoodSuite
+
+> FoodSuite is restaurant management and point of sale (POS) software made for Bangladesh. It covers billing, kitchen display, stock, recipe costing and daily profit and loss in one system, works offline, and costs BDT 10,000 per month with all twelve modules included.
+
+Key facts:
+
+- Built for: restaurants, cafés and coffee shops, pastry shops, and multi-outlet chains
+- Market: Bangladesh, with Bangla on every screen, receipt and report, and amounts in taka
+- Runs on: phone, tablet or counter PC
+- Offline: billing continues without internet and syncs when the connection returns
+- Payments: bKash, Nagad, card and cash, which can be split across one bill
+- Tax: VAT and service charge on every bill, with tax reports and Mushak export
+- Price: BDT 10,000 per month, with no feature tiers
+- Book a demo: WhatsApp +880 1708-777376
+
+The dishes, costs and figures in the website's live demo are illustrative samples, not customer data.
+
+## Product
+
+- [Full product information](https://www.foodsuite.app/llms-full.txt): every feature, pricing, setup steps and FAQ as plain text
+- [What you get](https://www.foodsuite.app/#features): features by area
+- [Pricing](https://www.foodsuite.app/#pricing): the single plan and its twelve modules
+- [FAQ](https://www.foodsuite.app/#faq): offline use, branches, payments, data import, permissions and backups
+
+## Optional
+
+- [Live demo](https://www.foodsuite.app/#demo): try a sample bill in the browser
+- [Loss calculator](https://www.foodsuite.app/#calc): estimate monthly loss from wasted or unaccounted ingredients
